@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cerrajería Mendoza</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #000;
+      color: #fff;
+    }
+    header {
+      text-align: center;
+      padding: 2rem;
+      background: linear-gradient(90deg, #ff9d00, #ff4500);
+    }
+    header img {
+      max-width: 250px;
+      display: block;
+      margin: auto;
+    }
+    header h1 {
+      margin: 0.5rem 0 0;
+      font-size: 2.5rem;
+      text-shadow: 0 0 10px #ffb347, 0 0 20px #ff4500;
+    }
+    section {
+      padding: 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: #ffb347;
+      text-shadow: 0 0 10px #ff9d00, 0 0 20px #ff4500;
+    }
+    .servicios {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: #111;
+      padding: 1rem;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 0 10px #00f7ff, 0 0 20px #0077ff;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      max-width: 100%;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+    }
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 2rem 1rem;
+      border-top: 2px solid #ff9d00;
+    }
+    .contacto a {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      box-shadow: 0 0 10px #00ffea, 0 0 20px #0077ff;
+      transition: background 0.3s ease;
+    }
+    .whatsapp { background: #25D366; }
+    .facebook { background: #1877F2; }
+    .whatsapp:hover, .facebook:hover { opacity: 0.8; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- Logo -->
+    <img src="logo.jpeg" alt="Logo Cerrajería Mendoza">
+    <h1>Cerrajería Mendoza</h1>
+    <p>Doméstica y Automotriz 🔑</p>
+  </header>
+
+  <section>
+    <h2>Servicios</h2>
+    <div class="servicios">
+      <div class="card">
+        <img src="exe.jpeg" alt="Llaves automotrices">
+        <h3>Fabricación de llaves desde cero</h3>
+        <p>Realizamos llaves nuevas para autos, casas y oficinas.</p>
+      </div>
+      <div class="card">
+        <img src="llaves2.jpeg" alt="Llaves y controles">
+        <h3>Reparación e instalación</h3>
+        <p>Switcheras, cilindros y cerraduras con repuestos de calidad.</p>
+      </div>
+      <div class="card">
+        <img src="cosa.jpeg" alt="Apertura de vehículos">
+        <h3>Apertura de vehículos y apartamentos</h3>
+        <p>Servicio rápido y sin daños, disponible 24/7.</p>
+      </div>
+      <div class="card">
+        <img src="este.jpeg" alt="Duplicado de controles">
+        <h3>Duplicación de llaves y controles</h3>
+        <p>Copias de llaves y programación de controles automotrices.</p>
+      </div>
+      <div class="card">
+        <img src="llaves.jpeg" alt="Amestramiento de llaves">
+        <h3>Amestración de llaves</h3>
+        <p>Sistemas maestros para mayor comodidad y seguridad.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <h2>Contáctanos</h2>
+    <div class="contacto">
+      <a class="whatsapp" href="https://wa.me/584242837215" target="_blank">📱 WhatsApp</a>
+      <a class="facebook" href="https://www.facebook.com/share/1CVfndh5FN/" target="_blank">📘 Facebook</a>
+    </div>
+    <p>© 2025 Cerrajería Mendoza - Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
